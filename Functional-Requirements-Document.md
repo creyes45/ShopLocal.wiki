@@ -13,3 +13,6 @@
 |11| Users can change their usernames | Low | None |
 |12| Users can add a bio to their account | Low | Users can change the bio at any time, or not include one should they choose |
 |13| Users can upload photos or videos (shorter than 1 minute) to their profiles which are displayed until the user takes them down | High | None |
+|14| Business can offer coupons on their page | Med | None |
+|15| Business can purchase ads displayed on profiles who have aligning interest with their company/products | Med | None |
+|16| Business should be able to see how many interactions their posts and profiles are getting | Low | These interactions are graphically displayed and can be sorted by Week, Month, and Year |
