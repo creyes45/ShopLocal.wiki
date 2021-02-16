@@ -1,1 +1,1 @@
-Welcome to the ShopLocal wiki!
+[Functional Requirements Document](https://github.com/creyes45/ShopLocal/wiki/Functional-Requirements-Document)
