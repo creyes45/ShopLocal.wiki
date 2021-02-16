@@ -1,1 +1,3 @@
 [Functional Requirements Document](https://github.com/creyes45/ShopLocal/wiki/Functional-Requirements-Document)
+
+[Non-Functional Requirements Document](https://github.com/creyes45/ShopLocal/wiki/Non-Functional-Requirements-Document)
