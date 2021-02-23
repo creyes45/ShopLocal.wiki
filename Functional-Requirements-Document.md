@@ -11,12 +11,11 @@
 |9| Users can unfollow profiles | High | None |
 |10| Users can report posts that are spam, or are against site rules. | Med | Users can also just flag posts they don't want on their feed or want to see less of similar posts |
 |11| Users can change their usernames | Low | None |
-|12| Users can add a bio to their account | Low | Users can change the bio at any time, or not include one should they choose |
-|13| Users can upload photos or videos (shorter than 1 minute) to their profiles which are displayed until the user takes them down | High | None |
-|14| Business can offer coupons on their page | Med | None |
-|15| Business can purchase ads displayed on profiles who have aligning interest with their company/products | Med | None |
-|16| Business should be able to see how many interactions their posts and profiles are getting | Low | These interactions are graphically displayed and can be sorted by Week, Month, and Year |
-|17| User can sign in using username and password combination | High | Extend from #2 |
-|18| User can sign in using email address and password combination | High | Extend from #2 |
-|19| Administrator can remove posts reported by users if necessary | High | Include from #10 |
-|20| Administrator can limit certain profiles or ban them if necessary | High | Include from #10 |
+|12| Users can upload photos or videos (shorter than 1 minute) to their profiles which are displayed until the user takes them down | High | None |
+|13| Business can offer coupons on their page | Med | None |
+|14| Business can purchase ads displayed on profiles who have aligning interest with their company/products | Med | None |
+|15| Business should be able to see how many interactions their posts and profiles are getting | Low | These interactions are graphically displayed and can be sorted by Week, Month, and Year |
+|16| User can sign in using username and password combination | High | Extend from #2 |
+|17| User can sign in using email address and password combination | High | Extend from #2 |
+|18| Administrator can remove posts reported by users if necessary | High | Include from #10 |
+|19| Administrator can limit certain profiles or ban them if necessary | High | Include from #10 |
