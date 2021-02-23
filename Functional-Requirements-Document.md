@@ -1,7 +1,7 @@
 | ID  | Requirement | Priority | Comment |
 | --- | ---         | ---      | ---     |
 |1| Users should be able to sign-up with and email address and password, and must create a unique username to the site | High | None |
-|2| Users can sign-in using their account details | High | Users can use either email or username to sign-in |
+|2| Users can sign-in using their account details | High | None |
 |3| Users can choose to reset their passwords by entering their email to receive an automated "Reset Your Password" email response | Med | Users cannot pick the same password as the one that they are changing it from |
 |4| Users can upload profile pictures from their photos or they can pick a photo they have previously uploaded to the app | Med | Profile pictures are displayed but previous ones are not visible. In addition profile pictures can be removed for a default icon |
 |5| Users can create posts that will be displayed on their profiles | High | None |
@@ -16,3 +16,7 @@
 |14| Business can offer coupons on their page | Med | None |
 |15| Business can purchase ads displayed on profiles who have aligning interest with their company/products | Med | None |
 |16| Business should be able to see how many interactions their posts and profiles are getting | Low | These interactions are graphically displayed and can be sorted by Week, Month, and Year |
+|17| User can sign in using username and password combination | High | Extend from #2 |
+|18| User can sign in using email address and password combination | High | Extend from #2 |
+|19| Administrator can remove posts reported by users if necessary | High | Include from #10 |
+|20| Administrator can limit certain profiles or ban them if necessary | High | Include from #10 |
