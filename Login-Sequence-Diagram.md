@@ -1,0 +1,1 @@
+![Login Sequence Diagram](https://raw.githubusercontent.com/creyes45/ShopLocal/main/pics/LoginSequenceDiagram.png)
