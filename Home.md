@@ -8,3 +8,6 @@
 
 [Registration Sequence Diagram](https://github.com/creyes45/ShopLocal/wiki/Registration-Sequence-Diagram)
 
+[Login Sequence Diagram](https://github.com/creyes45/ShopLocal/wiki/Login-Sequence-Diagram)
+
+[Create Posts Sequence Diagram](https://github.com/creyes45/ShopLocal/wiki/Create-Posts-Sequence-Diagram)
