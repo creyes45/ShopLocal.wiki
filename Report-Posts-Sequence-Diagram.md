@@ -1,0 +1,1 @@
+![Report Posts Sequence Diagram](https://raw.githubusercontent.com/creyes45/ShopLocal/main/pics/ReportPostsSequenceDiagram.png)
