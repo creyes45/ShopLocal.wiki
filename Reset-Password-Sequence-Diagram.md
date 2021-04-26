@@ -1,0 +1,1 @@
+![Reset Password Sequence Diagram](https://raw.githubusercontent.com/creyes45/ShopLocal/main/pics/ResetPasswordSequenceDiagram.png)
