@@ -1,0 +1,1 @@
+![Offer Coupons Sequence Diagram](https://raw.githubusercontent.com/creyes45/ShopLocal/main/pics/OfferCouponsSequenceDiagram.png)
