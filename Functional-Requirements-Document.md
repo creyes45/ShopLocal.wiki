@@ -16,8 +16,8 @@
 |14| Business can purchase ads displayed on profiles who have aligning interest with their company/products | Med | None |
 |15| Business should be able to see how many interactions their posts and profiles are getting | Low | None |
 |16| Users can see interactions from their ads that are graphically displayed and can be sorted by Week, Month, and Year | Med | Include from #15 |
-|17| User can sign in using username and password combination | High | Extend from #2 |
-|18| User can sign in using email address and password combination | High | Extend from #2 |
+|17| User can sign in using username and password combination | High | Include from #2 |
+|18| User can sign in using email address and password combination | High | Include from #2 |
 |19| Administrators can review posts that users report and decide their disciplinary measures if any | High | None |
 |20| Administrator can limit certain profiles or ban them if necessary | High | Include from #19 |
 |21|Administrator can remove posts reported by users if necessary | High | Include from #19 |
