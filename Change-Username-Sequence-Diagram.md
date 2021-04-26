@@ -1,0 +1,1 @@
+![Change Username Sequence Diagram](https://raw.githubusercontent.com/creyes45/ShopLocal/main/pics/ChangeUsernameSequenceDiagram.png)
