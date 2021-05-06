@@ -1,1 +1,2 @@
- Pages: "Administrator Review Posts", "Create Posts", "Login", and "Purchase AdSpace" have includes consolidating other functional requirements related to their Sequence diagram.
+ Sequence Diagram Note:
+Pages "Administrator Review Posts Sequence Diagram", "Create Posts Sequence Diagram", "Login Sequence Diagram", and "Purchase AdSpace Sequence Diagram" have includes consolidating other functional requirements related to their Sequence diagram.
