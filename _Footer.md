@@ -1,1 +1,1 @@
- 
+ Pages: "Administrator Review Posts", "Create Posts", "Login", and "Purchase AdSpace" have includes consolidating other functional requirements related to their Sequence diagram.
