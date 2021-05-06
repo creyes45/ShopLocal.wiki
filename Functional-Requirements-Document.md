@@ -14,10 +14,8 @@
 |12| Business can offer coupons on their page | Med | None |
 |13| Business can purchase ads displayed on profiles who have aligning interest with their company/products | Med | None |
 |14| Business should be able to see how many interactions their posts and profiles are getting | Low | None |
-|15| Users can see interactions from their ads that are graphically displayed and can be sorted by Week, Month, and Year | Med | Include from #15 |
-|16| User can sign in using username and password combination | High | Include from #2 |
-|17| User can sign in using email address and password combination | High | Include from #2 |
-|18| Administrators can review posts that users report and decide their disciplinary measures if any | High | None |
-|19| Administrator can limit certain profiles or ban them if necessary | High | Include from #19 |
-|20|Administrator can remove posts reported by users if necessary | High | Include from #19 |
-|21| Business can promote posts like ads that users can interact with like a normal post | Med | Include from #14 |
+|15| Administrators can review posts that users report and decide their disciplinary measures if any | High | None |
+|16| Administrator can ban profiles if necessary | High | Include from #16 |
+|17|Administrator can remove posts reported by users if necessary | High | Include from #16 |
+|18| Business can promote posts like ads that users can interact with like a normal post | Med | Include from #13 |
+|19| Users can login with email and password combo or username and password combo | Med | Include from #2 |
