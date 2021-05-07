@@ -2,11 +2,7 @@
 
 [Non-Functional Requirements Document](https://github.com/creyes45/ShopLocal/wiki/Non-Functional-Requirements-Document)
 
-[Use-Case Diagram](https://github.com/creyes45/ShopLocal/wiki/Use-Case-Diagram)
-
-[Improved Use-Case Diagram](https://github.com/creyes45/ShopLocal/wiki/Improved-Use-Case-Diagram)
-
-[Final Use-Case Diagram](https://github.com/creyes45/ShopLocal/wiki/Final-Use-Case-Diagram)
+[Use-Case Diagram](https://github.com/creyes45/ShopLocal/wiki/Final-Use-Case-Diagram)
 
 [Registration Sequence Diagram](https://github.com/creyes45/ShopLocal/wiki/Registration-Sequence-Diagram)
 
