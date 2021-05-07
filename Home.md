@@ -6,6 +6,8 @@
 
 [Improved Use-Case Diagram](https://github.com/creyes45/ShopLocal/wiki/Improved-Use-Case-Diagram)
 
+[Final Use-Case Diagram](https://github.com/creyes45/ShopLocal/wiki/Final-Use-Case-Diagram)
+
 [Registration Sequence Diagram](https://github.com/creyes45/ShopLocal/wiki/Registration-Sequence-Diagram)
 
 [Login Sequence Diagram](https://github.com/creyes45/ShopLocal/wiki/Login-Sequence-Diagram)
